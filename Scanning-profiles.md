@@ -37,6 +37,14 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ```
 -p- -sV --script http-waf-detect,http-waf-fingerprint 
 ```
+###HTTP Enumeration Scan
+```
+-p- -sV --script http-enum 
+```
+###HTTP Scan
+```
+-p- -sV --script "http-* and not(dos or brute)"
+```
 ###HTTP Shellshock Scan
 ```
 -p- -sV --script http-shellshock 
@@ -124,14 +132,6 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ###Vuln Scan
 ```
 -p- -sV --script vuln 
-```
-###Web Enumeration Scan
-```
--p- -sV --script http-enum 
-```
-###Web Scan
-```
--p- -sV --script http-enum 
 ```
 ###Wordpress User Enum Scan
 ```
