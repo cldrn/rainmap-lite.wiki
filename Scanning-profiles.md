@@ -2,9 +2,17 @@
 This page lists all the available scanning profiles shipped with Rainmap Lite. 
 
 ##Contributions
-Do you have an awesome scanning command I missed? Please contribute to the project by sending your scanning profile and I'll add it to the database.
+Do you have an awesome scanning command I missed? Please contribute to the project by sending your scanning profile and I'll add it to the database and to our credits section.
 
 ##Available Scanning Profiles
+###DDOS Reflectors UDP Scan
+```
+–sU –A –PN –n –pU:19,53,123,161 --script=ntp-monlist,dns-recursion,snmp-sysdescr
+```
+###DDOS Slowloris Check Scan
+```
+–p- -sV --script=http-slowloris-check
+```
 ###DNS Enumeration Scan
 ```
 -sn --script dns-brute
@@ -21,9 +29,17 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ```
 -sU -sC -p-
 ```
+###HTTP WAF Scan
+```
+-p- -sV --script http-waf-detect,http-waf-fingerprint 
+```
 ###IIS Short Name Scan
 ```
 -p- -sV --script http-iis-short-name-brute
+```
+###IP Address Info Scan
+```
+ -p- -sV --script hostmap-ip2hosts,hostmap-bfk,hostmap-robtex,asn-query,whois-*
 ```
 ###Intense All Ports (Zenmap)
 ```
@@ -41,6 +57,10 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ```
 -T4 -A -v -Pn
 ```
+###JDWP Scan
+```
+-p- -sV --script jdwp-info,jdwp-version
+```
 ###PHP SELF XSS scan
 ```
 -p- -sV --script http-phpself-xss
@@ -57,6 +77,10 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ```
 -sn --traceroute
 ```
+###SCADA Modbus Scan
+```
+--script modbus-discover --script-args=modbus-discover.aggressive=true -p 502 
+```
 ###Slow Comprehensive Scan (Zenmap)
 ```
 -sS -sU -T4 -A -v -PE -PS80,443 -PA3389 -PP -PU40125 -PY --source-port 53 --script "default or (discovery and safe)"
@@ -64,6 +88,10 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ###SSL Scan
 ```
  -p- -sV --script ssl*
+```
+###SSL Heartbleed Scan
+```
+ -p- -sV --script ssl-heartbleed
 ```
 ###SMB Scan
 ```
@@ -89,4 +117,5 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ```
 -p- -sV --script http-enum 
 ```
-
+##Credits/References
+- DDOS Reflectors UDP Scan by hackertarget.com (https://hackertarget.com/nmap-cheatsheet-a-quick-reference-guide/)
