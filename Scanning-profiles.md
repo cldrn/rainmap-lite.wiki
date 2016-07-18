@@ -2,7 +2,7 @@
 This page lists all the available scanning profiles shipped with Rainmap Lite. 
 
 ##Contributions
-Do you have an awesome scanning command I missed? Please contribute to the project by sending your scanning profile and I'll add it to the database and to our credits section.
+Do you know an awesome Nmap scanning command I missed? Please contribute to the project by sending your scanning profile and I'll add it to the database and to our credits section.
 
 ##Available Scanning Profiles
 ###DDOS Reflectors UDP Scan
@@ -32,6 +32,10 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ###HTTP WAF Scan
 ```
 -p- -sV --script http-waf-detect,http-waf-fingerprint 
+```
+###HTTP Shellshock Scan
+```
+-p- -sV --script http-shellshock 
 ```
 ###IIS Short Name Scan
 ```
@@ -101,6 +105,10 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ```
 --script smb-security-mode -p139,445 -sU -sT
 ```
+###SMB Vuln Scan
+```
+--script smb-vuln-* -p139,445 -sU -sT
+```
 ###OS Detection
 ```
 -O --osscan-guess
@@ -116,6 +124,14 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ###Web Scan
 ```
 -p- -sV --script http-enum 
+```
+###Wordpress User Enum Scan
+```
+-p80 -sV --script http-wordpress-users
+```
+###Wordpress Enum Scan
+```
+-p- -sV --script http-wordpress-enum --script-args check-latest=true
 ```
 ##Credits/References
 - DDOS Reflectors UDP Scan by hackertarget.com (https://hackertarget.com/nmap-cheatsheet-a-quick-reference-guide/)
