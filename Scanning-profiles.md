@@ -5,6 +5,10 @@ This page lists all the available scanning profiles shipped with Rainmap Lite.
 Do you know an awesome Nmap scanning command I missed? Please contribute to the project by sending your scanning profile and I'll add it to the database and to our credits section.
 
 ##Available Scanning Profiles
+###Broadcast Scan
+```
+-sn --script broadcast
+```
 ###DDOS Reflectors UDP Scan
 ```
 –sU –A –PN –n –pU:19,53,123,161 --script=ntp-monlist,dns-recursion,snmp-sysdescr
@@ -80,6 +84,10 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ###Quick trace route (Zenmap)
 ```
 -sn --traceroute
+```
+###RPC Scan
+```
+-p- -sV --script rpc-grind
 ```
 ###SCADA Modbus Scan
 ```
