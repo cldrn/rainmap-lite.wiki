@@ -5,6 +5,10 @@ This page lists all the available scanning profiles shipped with Rainmap Lite.
 Do you have an awesome scanning command I missed? Please contribute to the project by sending your scanning profile and I'll add it to the database.
 
 ##Available Scanning Profiles
+###DNS Enumeration Scan
+```
+-sn --script dns-brute
+```
 ###Fast scan
 ```
 -F -n -T4 --max-retries 1
@@ -16,6 +20,10 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ###Full UDP scan with default scripts
 ```
 -sU -sC -p-
+```
+###IIS Short Name Scan
+```
+-p- -sV --script http-iis-short-name-brute
 ```
 ###Intense All Ports (Zenmap)
 ```
@@ -32,6 +40,10 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ###Intense scan No ping (Zenmap)
 ```
 -T4 -A -v -Pn
+```
+###PHP SELF XSS scan
+```
+-p- -sV --script http-phpself-xss
 ```
 ###Ping scan (Zenmap)
 ```
@@ -57,9 +69,17 @@ Do you have an awesome scanning command I missed? Please contribute to the proje
 ```
 --script "smb* and not(dos or brute)" -p139,445 -sU -sT
 ```
+###SMB Signing Scan
+```
+--script smb-security-mode -p139,445 -sU -sT
+```
 ###OS Detection
 ```
 -O --osscan-guess
+```
+###Vuln Scan
+```
+-p- -sV --script vuln 
 ```
 ###Web Enumeration Scan
 ```
