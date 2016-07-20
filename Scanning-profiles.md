@@ -5,6 +5,10 @@ This page lists all the available scanning profiles shipped with Rainmap Lite.
 Do you know an awesome Nmap scanning command I missed? Please contribute to the project by sending your scanning profile and I'll add it to the database and to our credits section.
 
 ##Available Scanning Profiles
+###BACNET Scan
+```
+--script bacnet-info -sU  -p47808
+```
 ###Broadcast Scan
 ```
 -sn --script broadcast
@@ -20,6 +24,10 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ###DNS Enumeration Scan
 ```
 -sn --script dns-brute
+```
+###ENIP Scan
+```
+--script enip-info -sU  -p44818
 ```
 ###Fast scan
 ```
@@ -97,6 +105,10 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ```
 -p- -sV --script rpc-grind
 ```
+###S7 Scan
+```
+--script s7-info.nse -p102
+```
 ###SCADA Modbus Scan
 ```
 --script modbus-discover --script-args=modbus-discover.aggressive=true -p 502 
@@ -128,6 +140,10 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ###OS Detection
 ```
 -O --osscan-guess
+```
+###VNC Scan
+```
+-p- -sV --script vnc-info 
 ```
 ###Vuln Scan
 ```
