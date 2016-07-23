@@ -57,6 +57,10 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ```
 -p- -sV --script http-shellshock 
 ```
+###HTTP MS15-034 Scan
+```
+-p80,433 -sV --script http-vuln-cve2015-1635
+```
 ###IIS Short Name Scan
 ```
 -p- -sV --script http-iis-short-name-brute
