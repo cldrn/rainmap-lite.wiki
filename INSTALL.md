@@ -10,6 +10,7 @@ Install it with `pip install lxml`
 ```
 git clone https://github.com/cldrn/rainmap-lite
 ```
+- Update nmaper-cronjob.py with your SMTP credentials to receive email alerts.
 - Add a cron task to execute nmaper-cronjob.py periodically. For example:
 ```
 */5 * * * * cd <App path> && /usr/bin/python nmaper-cronjob.py >> /var/log/nmaper.log 2>&1
