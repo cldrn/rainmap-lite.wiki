@@ -2,6 +2,8 @@
 #Prerequisites
 - Django (Tested on Django 1.9)
 If you do not have Django installed use: `pip install Django`
+- lxml
+Install it with `pip install lxml`
 
 ##Linux/OSX
 - Download the code from this repository.
