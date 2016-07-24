@@ -37,6 +37,10 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ```
 -sV --version-all -p- -sT
 ```
+###Full Service with scripts Scan
+```
+-sV --version-all -p- -sT -sC
+```
 ###Full UDP scan with default scripts
 ```
 -sU -sC -p-
@@ -163,3 +167,4 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ```
 ##Credits/References
 - DDOS Reflectors UDP Scan by hackertarget.com (https://hackertarget.com/nmap-cheatsheet-a-quick-reference-guide/)
+- Full Service TCP Connect with scripts by @_hkm (https://hakim.ws)
