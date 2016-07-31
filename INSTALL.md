@@ -32,3 +32,4 @@ For security RainmapLite does not have any default administrative user out of bo
 ```
 python manage.py createsuperuser
 ```
+The administrative console URL is '/console/'.
