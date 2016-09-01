@@ -33,3 +33,6 @@ For security RainmapLite does not have any default administrative user out of bo
 python manage.py createsuperuser
 ```
 The administrative console URL is '/console/'.
+
+##Docker
+@jgamblin posted a [Docker container for Rainmap Lite](http://jerrygamblin.com/2016/08/30/rainmap-container/).
