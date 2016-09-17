@@ -31,7 +31,7 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ```
 ###Fast scan
 ```
--F -n -T4 --max-retries 1
+-F -T4 --max-retries 1
 ```
 ###Full Service Scan
 ```
@@ -84,10 +84,6 @@ Do you know an awesome Nmap scanning command I missed? Please contribute to the 
 ###Intense scan plus UDP (Zenmap)
 ```
 -sS -sU -T4 -A -v
-```
-###Intense scan No ping (Zenmap)
-```
--T4 -A -v -Pn
 ```
 ###JDWP Scan
 ```
