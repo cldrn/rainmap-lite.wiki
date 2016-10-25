@@ -1,6 +1,6 @@
 #INSTALLATION
 #Prerequisites
-- Django (Tested on Django 1.9)
+- Django (Tested on Django 1.9.x and 1.10.x)
 If you do not have Django installed use: `pip install Django`
 - lxml
 Install it with `pip install lxml`
