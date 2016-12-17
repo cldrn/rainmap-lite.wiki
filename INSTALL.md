@@ -1,4 +1,6 @@
 #INSTALLATION
+To install Rainmap Lite just follow these steps (Or [watch this video](https://youtu.be/RsOd4uRtfTc))
+
 #Prerequisites
 - Django (Tested on Django 1.9.x and 1.10.x)
 If you do not have Django installed use: `pip install Django`
@@ -25,7 +27,7 @@ python manage.py loaddata nmapprofiles
 ```
 - Run the app (Or install it):
 ```
-python manage.py runserver 0.0.0.0:8080
+python manage.py runserver 127.0.0.1:8080
 ```
 ##Adding the first admin user
 For security RainmapLite does not have any default administrative user out of box. You need to create one by running the following command:
